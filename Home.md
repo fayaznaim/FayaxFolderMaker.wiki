@@ -1,4 +1,11 @@
 # Welcome to the FayaxFolderMaker wiki!
-Some of the pics might not be the most current but they will be pretty close. 
+
+## For each tab you can put in the text you desire or choose the options available within that tab to create folders. 
+
+
+The first tab is the "List to Folders" tab. You can type a list of text items and create folders by clicking on make folders. 
 
 ![List to folders tab. ](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/Listtofolderstab.jpg)
+
+
+The second tab is ...soon to be added. 
