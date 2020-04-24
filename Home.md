@@ -9,5 +9,11 @@
 
 
 ### The second tab is the "Numbered" tab. You can provide a starting number and an ending number to create numbered folders. 
-You can also added a static prepend- text or an -append text (suffix).
+You can also add a static prepend- text or an -append text (suffix).
 ![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/NumberedTab.jpg)
+
+
+
+
+
+If you have any questions please do not hesitate to email at fayaznaim@gmail.com
