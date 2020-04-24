@@ -8,4 +8,6 @@ The first tab is the "List to Folders" tab. You can type a list of text items an
 ![List to folders tab. ](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/Listtofolderstab.jpg)
 
 
-The second tab is ...soon to be added. 
+The second tab is the "Numbered" tab. You can provide a starting number and an ending number to create numbered folders. 
+You can also added a static prepend- text or an -append text (suffix).
+![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/NumberedTab.jpg)
