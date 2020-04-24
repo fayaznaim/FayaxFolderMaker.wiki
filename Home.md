@@ -8,7 +8,7 @@
 ![List to folders tab. ](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/Listtofolderstab.jpg)
 
 
-### The second tab is the "Numbered" tab. You can provide a starting number and an ending number to create numbered folders. 
+### The second tab is the "Numbered" tab. You can provide a starting number and then the total number of folders you want to be created from that starting number onward. 
 You can also add a static prepend- text or an -append text (suffix).
 ![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/NumberedTab.jpg)
 
