@@ -13,6 +13,7 @@ You can also add a static prepend- text or an -append text (suffix).
 ![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/NumberedTab.jpg)
 
 
+I will add the rest of the screenshots and other info as time permits. 
 
 
 
