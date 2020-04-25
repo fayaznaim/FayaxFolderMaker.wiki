@@ -13,6 +13,10 @@
 You can also add a static prepend- text or an -append text (suffix).
 ![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/NumberedTab.jpg)
 
+# Calendar tab
+### The third tab is the "Calendar" tab. You can choose different options here to get folders with different types of month and weekday options. Many other options can be desired but I did not have the time to code all possible solutions here yet. 
+https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/CalendarTab.jpg
+
 
 I will add the rest of the screenshots and other info as time permits. 
 
