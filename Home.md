@@ -17,6 +17,10 @@ You can also add a static prepend- text or an -append text (suffix).
 ### The third tab is the "Calendar" tab. You can choose different options here to get folders with different types of month and weekday options. Many other options can be desired but I did not have the time to code all possible solutions here yet. 
 ![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/CalendarTab.jpg)
 
+# Custom Folders tab
+### The fourth tab is the 'Custom folders" tab. This tab you can enter data and tab over to the next field to enter the name of the next folder that you might want. Just another way of entering data to create folders. 
+![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/CustomFolderstab.jpg)
+
 
 I will add the rest of the screenshots and other info as time permits. 
 
