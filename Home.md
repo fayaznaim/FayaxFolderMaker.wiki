@@ -27,6 +27,6 @@ You can also add a static prepend- text or an -append text (suffix).
 I will add the rest of the screenshots and other info as time permits. 
 
 # Specialized Folder tab
-
+![Specialized Tab](https://github.com/fayaznaim/FolderMaker/blob/master/screenshots/SpecializedTab.jpg)
 
 If you have any questions please do not hesitate to email at fayaznaim@gmail.com
