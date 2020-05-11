@@ -24,9 +24,12 @@ You can also add a static prepend- text or an -append text (suffix).
 # From Textfile tab
 ### The fifth tab is one of the more interesting ones. You can choose a text file and read its contents to create folders. You can also read the contents of the text file prior to create the folders...or for that matter just click on simulate to see that folders will be created. 
 ![](https://github.com/fayaznaim/FayaxFolderMaker/blob/master/screenshots/FromTextfilettab.jpg)
-I will add the rest of the screenshots and other info as time permits. 
+
 
 # Specialized Folder tab
+### Here are some predefined folder names. I will add more here as I come across some that might be useful. 
+Currently it makes US States, Countries, Animals, Elements of the periodic table, and car manufacturers.
+Please feel free to make some suggesstions for more lists here. 
 ![Specialized Tab](https://github.com/fayaznaim/FolderMaker/blob/master/screenshots/SpecializedTab.jpg)
 
 If you have any questions please do not hesitate to email at fayaznaim@gmail.com
